@@ -1,0 +1,684 @@
+{
+  "Abrams": {
+    "highly_recommended": [
+      "Rebuttal",
+      "Juggernaut",
+      "Decay",
+      "Toxic Bullets",
+      "Siphon Bullets"
+    ],
+    "generally_useful": [
+      "Healbane",
+      "Unstoppable",
+      "Warp Stone",
+      "Debuff Reducer"
+    ],
+    "source": "https://www.lockblaze.com/heroes/abrams",
+    "status": "retrieved"
+  },
+  "Apollo": {
+    "highly_recommended": [
+      "Slowing Hex",
+      "Counterspell",
+      "Spirit Resilience",
+      "Spellbreaker"
+    ],
+    "generally_useful": [
+      "Witchmail",
+      "Silence Wave"
+    ],
+    "source": "https://www.lockblaze.com/heroes/apollo",
+    "status": "retrieved"
+  },
+  "Baba": {
+    "highly_recommended": [
+      "Dispel Magic",
+      "Unstoppable",
+      "Indomitable"
+    ],
+    "generally_useful": [
+      "Cursed Relic",
+      "Spirit Resilience",
+      "Debuff Reducer",
+      "Spirit Shielding",
+      "Plated Armor",
+      "Disarming Hex",
+      "Suppressor",
+      "Spirit Sap",
+      "Rebuttal",
+      "Knockdown"
+    ],
+    "source": "https://www.lockblaze.com/heroes/baba",
+    "status": "retrieved"
+  },
+  "Bebop": {
+    "highly_recommended": [
+      "Indomitable",
+      "Unstoppable"
+    ],
+    "generally_useful": [
+      "Warp Stone",
+      "Counterspell",
+      "Dispel Magic",
+      "Knockdown",
+      "Ethereal Shift"
+    ],
+    "source": "https://www.lockblaze.com/heroes/bebop",
+    "status": "retrieved"
+  },
+  "Billy": {
+    "highly_recommended": [
+      "Rebuttal",
+      "Slowing Hex",
+      "Dispel Magic"
+    ],
+    "generally_useful": [
+      "Knockdown",
+      "Cursed Relic",
+      "Counterspell",
+      "Unstoppable",
+      "Silence Wave"
+    ],
+    "source": "https://www.lockblaze.com/heroes/billy",
+    "status": "retrieved"
+  },
+  "Calico": {
+    "highly_recommended": [
+      "Slowing Hex",
+      "Silence Wave",
+      "Cursed Relic",
+      "Enchanter's Emblem",
+      "Stamina Mastery",
+      "Dispel Magic",
+      "Decay"
+    ],
+    "generally_useful": [
+      "Healbane",
+      "Spirit Resilience"
+    ],
+    "source": "https://www.lockblaze.com/heroes/calico",
+    "status": "retrieved"
+  },
+  "Celeste": {
+    "highly_recommended": [
+      "Spirit Resilience",
+      "Witchmail",
+      "Dispel Magic",
+      "Slowing Hex",
+      "Knockdown"
+    ],
+    "generally_useful": [
+      "Warp Stone",
+      "Disarming Hex"
+    ],
+    "source": "https://www.lockblaze.com/heroes/celeste",
+    "status": "retrieved"
+  },
+  "Deadman Danny": {
+    "highly_recommended": [],
+    "generally_useful": [],
+    "source": "https://www.lockblaze.com/heroes/deadman-danny",
+    "status": "counter_items_not_retrieved"
+  },
+  "Drifter": {
+    "highly_recommended": [
+      "Debuff Reducer",
+      "Counterspell",
+      "Disarming Hex",
+      "Plated Armor",
+      "Healbane",
+      "Inhibitor"
+    ],
+    "generally_useful": [
+      "Divine Barrier",
+      "Metal Skin",
+      "Crippling Headshot",
+      "Dispel Magic"
+    ],
+    "source": "https://www.lockblaze.com/heroes/drifter",
+    "status": "retrieved"
+  },
+  "Dynamo": {
+    "highly_recommended": [
+      "Unstoppable"
+    ],
+    "generally_useful": [
+      "Reactive Barrier",
+      "Rescue Beam",
+      "Knockdown",
+      "Cursed Relic"
+    ],
+    "source": "https://www.lockblaze.com/heroes/dynamo",
+    "status": "retrieved"
+  },
+  "Graves": {
+    "highly_recommended": [
+      "Ricochet",
+      "Dispel Magic",
+      "Spirit Resilience"
+    ],
+    "generally_useful": [
+      "Return Fire",
+      "Silence Wave",
+      "Spirit Shielding"
+    ],
+    "source": "https://www.lockblaze.com/heroes/graves",
+    "status": "retrieved"
+  },
+  "Grey Talon": {
+    "highly_recommended": [
+      "Spirit Resilience",
+      "Spirit Shielding",
+      "Counterspell",
+      "Spellbreaker",
+      "Knockdown",
+      "Ethereal Shift"
+    ],
+    "generally_useful": [
+      "Slowing Hex",
+      "Rusted Barrel",
+      "Enchanter's Emblem",
+      "Dispel Magic"
+    ],
+    "source": "https://www.lockblaze.com/heroes/grey-talon",
+    "status": "retrieved"
+  },
+  "Haze": {
+    "highly_recommended": [
+      "Indomitable",
+      "Plated Armor"
+    ],
+    "generally_useful": [
+      "Warp Stone",
+      "Return Fire",
+      "Metal Skin",
+      "Healbane",
+      "Ethereal Shift",
+      "Dispel Magic",
+      "Cursed Relic",
+      "Knockdown"
+    ],
+    "source": "https://www.lockblaze.com/heroes/haze",
+    "status": "retrieved"
+  },
+  "Holliday": {
+    "highly_recommended": [
+      "Counterspell",
+      "Unstoppable",
+      "Spirit Resilience"
+    ],
+    "generally_useful": [
+      "Indomitable",
+      "Knockdown",
+      "Cursed Relic",
+      "Slowing Hex",
+      "Rescue Beam"
+    ],
+    "source": "https://www.lockblaze.com/heroes/holliday",
+    "status": "retrieved"
+  },
+  "Infernus": {
+    "highly_recommended": [
+      "Dispel Magic",
+      "Healbane",
+      "Debuff Reducer",
+      "Slowing Hex"
+    ],
+    "generally_useful": [
+      "Ethereal Shift",
+      "Siphon Bullets",
+      "Unstoppable",
+      "Toxic Bullets",
+      "Silence Wave",
+      "Inhibitor",
+      "Warp Stone",
+      "Counterspell",
+      "Plated Armor"
+    ],
+    "source": "https://www.lockblaze.com/heroes/infernus",
+    "status": "retrieved"
+  },
+  "Ivy": {
+    "highly_recommended": [
+      "Dispel Magic",
+      "Counterspell",
+      "Unstoppable",
+      "Stamina Mastery"
+    ],
+    "generally_useful": [
+      "Warp Stone",
+      "Silence Wave",
+      "Healbane",
+      "Ethereal Shift",
+      "Siphon Bullets",
+      "Metal Skin"
+    ],
+    "source": "https://www.lockblaze.com/heroes/ivy",
+    "status": "retrieved"
+  },
+  "Kelvin": {
+    "highly_recommended": [
+      "Slowing Hex",
+      "Knockdown",
+      "Silence Wave",
+      "Healbane",
+      "Stamina Mastery",
+      "Ethereal Shift"
+    ],
+    "generally_useful": [
+      "Toxic Bullets",
+      "Decay"
+    ],
+    "source": "https://www.lockblaze.com/heroes/kelvin",
+    "status": "retrieved"
+  },
+  "Lady Geist": {
+    "highly_recommended": [
+      "Decay",
+      "Silence Wave",
+      "Healbane",
+      "Silencer"
+    ],
+    "generally_useful": [
+      "Slowing Hex",
+      "Restorative Locket",
+      "Toxic Bullets",
+      "Dispel Magic",
+      "Counterspell",
+      "Cursed Relic",
+      "Metal Skin",
+      "Plated Armor"
+    ],
+    "source": "https://www.lockblaze.com/heroes/lady-geist",
+    "status": "retrieved"
+  },
+  "Lash": {
+    "highly_recommended": [
+      "Slowing Hex",
+      "Ethereal Shift",
+      "Counterspell",
+      "Knockdown"
+    ],
+    "generally_useful": [
+      "Indomitable",
+      "Unstoppable",
+      "Silence Wave",
+      "Spirit Resilience",
+      "Enchanter's Emblem",
+      "Phantom Strike"
+    ],
+    "source": "https://www.lockblaze.com/heroes/lash",
+    "status": "retrieved"
+  },
+  "McGinnis": {
+    "highly_recommended": [
+      "Monster Rounds",
+      "Knockdown",
+      "Stamina Mastery",
+      "Healbane",
+      "Fleetfoot"
+    ],
+    "generally_useful": [
+      "Cultist Sacrifice"
+    ],
+    "source": "https://www.lockblaze.com/heroes/mcginnis",
+    "status": "retrieved"
+  },
+  "Mirage": {
+    "highly_recommended": [
+      "Dispel Magic",
+      "Unstoppable",
+      "Knockdown",
+      "Debuff Reducer",
+      "Toxic Bullets"
+    ],
+    "generally_useful": [
+      "Slowing Hex",
+      "Restorative Shot",
+      "Rapid Recharge"
+    ],
+    "source": "https://www.lockblaze.com/heroes/mirage",
+    "status": "retrieved"
+  },
+  "Mina": {
+    "highly_recommended": [
+      "Slowing Hex",
+      "Silence Wave",
+      "Cursed Relic",
+      "Spirit Resilience",
+      "Dispel Magic"
+    ],
+    "generally_useful": [
+      "Knockdown"
+    ],
+    "source": "https://www.lockblaze.com/heroes/mina",
+    "status": "retrieved"
+  },
+  "Mo and Krill": {
+    "highly_recommended": [
+      "Indomitable",
+      "Unstoppable",
+      "Decay",
+      "Toxic Bullets",
+      "Healbane"
+    ],
+    "generally_useful": [
+      "Reactive Barrier",
+      "Silence Wave",
+      "Slowing Hex",
+      "Counterspell",
+      "Knockdown",
+      "Cursed Relic",
+      "Debuff Reducer"
+    ],
+    "source": "https://www.lockblaze.com/heroes/mo-and-krill",
+    "status": "retrieved"
+  },
+  "Nurse Harrow": {
+    "highly_recommended": [],
+    "generally_useful": [],
+    "source": "https://www.lockblaze.com/heroes/nurse-harrow",
+    "status": "counter_items_not_retrieved"
+  },
+  "Paige": {
+    "highly_recommended": [
+      "Dispel Magic",
+      "Unstoppable",
+      "Spirit Resilience"
+    ],
+    "generally_useful": [
+      "Knockdown",
+      "Cursed Relic",
+      "Silence Wave",
+      "Spirit Shielding"
+    ],
+    "source": "https://www.lockblaze.com/heroes/paige",
+    "status": "retrieved"
+  },
+  "Paradox": {
+    "highly_recommended": [
+      "Indomitable",
+      "Dispel Magic",
+      "Stamina Mastery",
+      "Ethereal Shift",
+      "Counterspell"
+    ],
+    "generally_useful": [
+      "Silence Wave"
+    ],
+    "source": "https://www.lockblaze.com/heroes/paradox",
+    "status": "retrieved"
+  },
+  "Pocket": {
+    "highly_recommended": [
+      "Slowing Hex",
+      "Silence Wave",
+      "Dispel Magic"
+    ],
+    "generally_useful": [
+      "Cursed Relic",
+      "Counterspell",
+      "Divine Barrier",
+      "Ethereal Shift"
+    ],
+    "source": "https://www.lockblaze.com/heroes/pocket",
+    "status": "retrieved"
+  },
+  "Rat King": {
+    "highly_recommended": [
+      "Plated Armor",
+      "Dispel Magic",
+      "Cursed Relic"
+    ],
+    "generally_useful": [
+      "Debuff Reducer",
+      "Unstoppable",
+      "Armor Piercer",
+      "Bullet Resilience",
+      "Metal Skin",
+      "Disarming Hex",
+      "Siphon Bullets",
+      "Toxic Bullets"
+    ],
+    "source": "https://www.lockblaze.com/heroes/ratking",
+    "status": "retrieved"
+  },
+  "Rem": {
+    "highly_recommended": [
+      "Slowing Hex",
+      "Counterspell",
+      "Decay",
+      "Spirit Resilience"
+    ],
+    "generally_useful": [
+      "Spirit Shielding",
+      "Knockdown",
+      "Cursed Relic",
+      "Healbane",
+      "Toxic Bullets",
+      "Silence Wave"
+    ],
+    "source": "https://www.lockblaze.com/heroes/rem",
+    "status": "retrieved"
+  },
+  "Seven": {
+    "highly_recommended": [
+      "Dispel Magic",
+      "Knockdown",
+      "Disarming Hex",
+      "Spirit Resilience"
+    ],
+    "generally_useful": [
+      "Healbane",
+      "Slowing Hex"
+    ],
+    "source": "https://www.lockblaze.com/heroes/seven",
+    "status": "retrieved"
+  },
+  "Shiv": {
+    "highly_recommended": [
+      "Dispel Magic",
+      "Spellbreaker",
+      "Healbane",
+      "Decay"
+    ],
+    "generally_useful": [
+      "Counterspell",
+      "Ethereal Shift",
+      "Slowing Hex"
+    ],
+    "source": "https://www.lockblaze.com/heroes/shiv",
+    "status": "retrieved"
+  },
+  "Silver": {
+    "highly_recommended": [
+      "Return Fire",
+      "Metal Skin",
+      "Disarming Hex",
+      "Colossus"
+    ],
+    "generally_useful": [
+      "Silence Wave",
+      "Cursed Relic",
+      "Bullet Resilience",
+      "Toxic Bullets",
+      "Warp Stone",
+      "Slowing Hex"
+    ],
+    "source": "https://www.lockblaze.com/heroes/silver",
+    "status": "retrieved"
+  },
+  "Solomon": {
+    "highly_recommended": [
+      "Knockdown",
+      "Counterspell",
+      "Cursed Relic",
+      "Spirit Resilience",
+      "Dispel Magic"
+    ],
+    "generally_useful": [],
+    "source": "https://www.lockblaze.com/heroes/solomon",
+    "status": "retrieved"
+  },
+  "The Doorman": {
+    "highly_recommended": [
+      "Silence Wave",
+      "Cursed Relic",
+      "Spirit Resilience",
+      "Dispel Magic"
+    ],
+    "generally_useful": [
+      "Enchanter's Emblem",
+      "Warp Stone",
+      "Unstoppable",
+      "Counterspell",
+      "Spirit Shielding",
+      "Debuff Reducer"
+    ],
+    "source": "https://www.lockblaze.com/heroes/the-doorman",
+    "status": "retrieved"
+  },
+  "The Magnificent Sinclair": {
+    "highly_recommended": [
+      "Slowing Hex",
+      "Knockdown",
+      "Spellbreaker",
+      "Spirit Resilience",
+      "Dispel Magic"
+    ],
+    "generally_useful": [
+      "Unstoppable",
+      "Cursed Relic"
+    ],
+    "source": "https://www.lockblaze.com/heroes/the-magnificent-sinclair",
+    "status": "retrieved"
+  },
+  "Venator": {
+    "highly_recommended": [
+      "Metal Skin",
+      "Disarming Hex"
+    ],
+    "generally_useful": [
+      "Bullet Resilience",
+      "Plated Armor"
+    ],
+    "source": "https://www.lockblaze.com/heroes/venator",
+    "status": "retrieved"
+  },
+  "Vindicta": {
+    "highly_recommended": [
+      "Knockdown",
+      "Phantom Strike",
+      "Stamina Mastery",
+      "Dispel Magic",
+      "Ethereal Shift"
+    ],
+    "generally_useful": [
+      "Slowing Hex",
+      "Counterspell",
+      "Unstoppable"
+    ],
+    "source": "https://www.lockblaze.com/heroes/vindicta",
+    "status": "retrieved"
+  },
+  "Violet": {
+    "highly_recommended": [],
+    "generally_useful": [],
+    "source": "https://www.lockblaze.com/heroes/violet",
+    "status": "counter_items_not_retrieved"
+  },
+  "Viscous": {
+    "highly_recommended": [
+      "Cursed Relic",
+      "Rebuttal",
+      "Silence Wave",
+      "Stamina Mastery"
+    ],
+    "generally_useful": [
+      "Healbane"
+    ],
+    "source": "https://www.lockblaze.com/heroes/viscous",
+    "status": "retrieved"
+  },
+  "Vyper": {
+    "highly_recommended": [
+      "Return Fire",
+      "Healbane"
+    ],
+    "generally_useful": [
+      "Metal Skin",
+      "Disarming Hex",
+      "Knockdown",
+      "Dispel Magic",
+      "Slowing Hex",
+      "Cursed Relic",
+      "Indomitable"
+    ],
+    "source": "https://www.lockblaze.com/heroes/vyper",
+    "status": "retrieved"
+  },
+  "Warden": {
+    "highly_recommended": [
+      "Dispel Magic",
+      "Unstoppable",
+      "Metal Skin",
+      "Stamina Mastery",
+      "Slowing Hex",
+      "Decay"
+    ],
+    "generally_useful": [
+      "Healbane",
+      "Ethereal Shift"
+    ],
+    "source": "https://www.lockblaze.com/heroes/warden",
+    "status": "retrieved"
+  },
+  "Wraith": {
+    "highly_recommended": [
+      "Unstoppable",
+      "Plated Armor",
+      "Ethereal Shift",
+      "Counterspell",
+      "Metal Skin",
+      "Return Fire"
+    ],
+    "generally_useful": [
+      "Indomitable",
+      "Healbane",
+      "Restorative Locket"
+    ],
+    "source": "https://www.lockblaze.com/heroes/wraith",
+    "status": "retrieved"
+  },
+  "Yamato": {
+    "highly_recommended": [
+      "Debuff Reducer",
+      "Spirit Resilience",
+      "Cursed Relic",
+      "Silencer",
+      "Silence Wave"
+    ],
+    "generally_useful": [
+      "Stamina Mastery",
+      "Decay"
+    ],
+    "source": "https://www.lockblaze.com/heroes/yamato",
+    "status": "retrieved"
+  },
+  "Victor": {
+    "highly_recommended": [
+      "Decay",
+      "Healbane",
+      "Spirit Burn",
+      "Slowing Hex",
+      "Crippling Headshot",
+      "Inhibitor"
+    ],
+    "generally_useful": [
+      "Cursed Relic",
+      "Silencer"
+    ],
+    "source": "https://www.lockblaze.com/heroes/victor",
+    "status": "retrieved"
+  }
+}

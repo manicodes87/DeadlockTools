@@ -1,0 +1,73 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deadlock-tools"
+version = "0.1.0"
+description = "A collection of Deadlock utilities"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "rich>=15.0.0",
+    "textual>=8.2.8",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+deadlock-tools = "deadlock_tools.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"deadlock_tools.resources" = ["*.json"]
+
+[dependency-groups]
+dev = [
+    "build>=1.6.1",
+    "poethepoet>=0.49.0",
+    "pyinstaller>=6.22.3",
+    "setuptools>=84.2.1",
+]
+
+
+[tool.poe.tasks]
+
+# Development
+run = "python -m deadlock_tools"
+
+# Python package distribution (.whl and .tar.gz)
+package = "python -m build"
+
+# PyInstaller: one-folder distribution
+exe = """
+pyinstaller
+--clean
+--noconfirm
+--name DeadlockTools
+--console
+--collect-all textual
+--collect-all rich
+--collect-data deadlock_tools
+--paths src
+src/deadlock_tools/__main__.py
+"""
+
+# PyInstaller: single executable
+exe-onefile = """
+pyinstaller
+--clean
+--noconfirm
+--onefile
+--name DeadlockTools
+--console
+--collect-all textual
+--collect-all rich
+--collect-data deadlock_tools
+--paths src
+src/deadlock_tools/__main__.py
+"""
+
