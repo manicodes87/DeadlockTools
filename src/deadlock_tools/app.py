@@ -5,7 +5,7 @@ from deadlock_tools.screens.main_menu import MainMenuScreen
 class DeadlockToolsApp(App):
 
     TITLE = "Deadlock Tools"
-    SUB_TITLE = "A collection of Deadlock utilities"
+    SUB_TITLE = "A collection of Deadlock Tools"
 
     CSS = """
     Screen {

@@ -7,7 +7,7 @@ cli = typer.Typer(name="deadlock-tools", help="A collection of Deadlock utilitie
 
 @cli.callback(invoke_without_command=True)
 def main_callback(ctx: typer.Context):
-    """Launch the interactive application."""
+    """Launch the interactive application"""
     if ctx.invoked_subcommand is None:
         app = DeadlockToolsApp()
         app.run()
